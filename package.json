@@ -1,0 +1,18 @@
+{
+  "name": "phil-portfolio-backend",
+  "version": "2.2.0",
+  "description": "Express API for Philemon Andrew Mwansumbule's portfolio: profile, skills, qualifications, projects, auth and contact messages.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

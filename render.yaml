@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: philemon-portfolio-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CORS_ORIGIN
+        value: "*"
+      - key: ADMIN_USERNAME
+        value: phil
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: ADMIN_TOKEN_SECRET
+        generateValue: true
+      - key: CONTACT_TO_EMAIL
+        value: philemonandrewjackson618@gmail.com
+      - key: WHATSAPP_NUMBER
+        value: "0623067300"

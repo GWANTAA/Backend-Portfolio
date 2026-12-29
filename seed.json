@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "version": 3,
+    "updatedAt": "2026-12-29T12:00:00.000Z"
+  },
+  "profile": {
+    "name": "Philemon Andrew Mwansumbule",
+    "shortName": "Philemon A.M.",
+    "initials": "P.M",
+    "role": "Data Scientist · Research Analyst · Full-Stack Developer · UI/UX Designer",
+    "roleShort": "Data Scientist & Full-Stack Developer",
+    "location": "Dar es Salaam, Tanzania",
+    "institution": "Eastern Africa Statistical Training Centre (EASTC)",
+    "email": "philemonandrewjackson618@gmail.com",
+    "phone": "0723 067 380",
+    "phoneAlt": "0623 067 300",
+    "whatsapp": "0623 067 300",
+    "github": "https://github.com/GWANTAA",
+    "twitter": "https://twitter.com/philleyofficial",
+    "linkedin": "https://www.linkedin.com/in/philemon-andrew-067591433",
+    "availability": "BSc Data Science graduate · open to full-time roles, freelance projects & research collaborations",
+    "heroTagline": "I turn raw data into clear decisions — and ambitious ideas into working products.",
+    "heroSummary": "I'm Philemon Andrew Mwansumbule, a Data Science graduate and full-stack developer who pairs statistical rigour with thoughtful interface design. From predictive models to production-ready web apps, I build things that are useful, explainable and made to last.",
+    "aboutLead": "I work where data, software and design meet — turning messy questions into clear, useful outcomes.",
+    "aboutBody": "I'm a Data Science graduate of EASTC in Dar es Salaam and a self-driven builder. My work sits at the intersection of statistical thinking and practical engineering: cleaning and interrogating data, training models that earn their place, and wrapping them in interfaces people actually enjoy using.",
+    "aboutBodySecondary": "Whether I'm modelling a dataset in Python, designing a MySQL schema or shipping a Node.js API to the cloud, I care about the same three things — clarity, craft and real-world impact. I learn fast, document well and sweat the details others skip.",
+    "careerGoal": "As a BSc in Data Science graduate, I'm seeking opportunities to apply data science and full-stack development to real-world problems.",
+    "updatedAt": "2026-12-29T12:00:00.000Z"
+  },
+  "stats": [
+    { "value": "2+", "label": "Years building" },
+    { "value": "12+", "label": "Tools in the toolkit" },
+    { "value": "3+", "label": "Projects shipped" },
+    { "value": "01", "label": "Degree earned" }
+  ],
+  "skills": [
+    {
+      "id": "programming",
+      "number": "01",
+      "title": "Programming & Product",
+      "tagline": "From interface to database",
+      "description": "Designing and shipping responsive front ends, REST APIs and relational data models that hold up in production.",
+      "items": [
+        { "name": "HTML5", "level": "Advanced", "score": 95 },
+        { "name": "CSS3", "level": "Advanced", "score": 90 },
+        { "name": "JavaScript", "level": "Proficient", "score": 82 },
+        { "name": "Python", "level": "Advanced", "score": 88 },
+        { "name": "Node.js / Express", "level": "Proficient", "score": 78 },
+        { "name": "SQL / MySQL", "level": "Proficient", "score": 80 },
+        { "name": "Git / GitHub", "level": "Advanced", "score": 85 },
+        { "name": "R", "level": "Working knowledge", "score": 68 },
+        { "name": "PHP", "level": "Working knowledge", "score": 60 }
+      ]
+    },
+    {
+      "id": "analytics",
+      "number": "02",
+      "title": "Data & Intelligence",
+      "tagline": "From raw data to confident decisions",
+      "description": "Turning complex datasets into models, visual stories and evidence that teams can act on with confidence.",
+      "items": [
+        { "name": "Machine Learning", "level": "Proficient", "score": 80 },
+        { "name": "Data Visualisation", "level": "Advanced", "score": 86 },
+        { "name": "Statistical Analysis", "level": "Advanced", "score": 84 },
+        { "name": "Pandas / NumPy", "level": "Advanced", "score": 88 },
+        { "name": "Deep Learning", "level": "Working knowledge", "score": 65 },
+        { "name": "Database Design", "level": "Proficient", "score": 78 },
+        { "name": "Research Methods", "level": "Advanced", "score": 82 },
+        { "name": "Power BI / Tableau", "level": "Proficient", "score": 72 },
+        { "name": "Stata", "level": "Working knowledge", "score": 66 },
+        { "name": "Orange", "level": "Working knowledge", "score": 62 }
+      ]
+    },
+    {
+      "id": "computing",
+      "number": "03",
+      "title": "Platforms & Operations",
+      "tagline": "Reliable tools, deployed properly",
+      "description": "Supporting the full delivery lifecycle — from spreadsheets and documentation to cloud hosting, GIS and IT fundamentals.",
+      "items": [
+        { "name": "MS Excel", "level": "Expert", "score": 92 },
+        { "name": "MS Word", "level": "Expert", "score": 95 },
+        { "name": "MS PowerPoint", "level": "Expert", "score": 90 },
+        { "name": "Cloud Hosting", "level": "Proficient", "score": 80 },
+        { "name": "Linux / Bash", "level": "Proficient", "score": 72 },
+        { "name": "Network Fundamentals", "level": "Working knowledge", "score": 68 },
+        { "name": "Cybersecurity Basics", "level": "Working knowledge", "score": 62 },
+        { "name": "IT Support", "level": "Proficient", "score": 78 },
+        { "name": "QGIS", "level": "Working knowledge", "score": 64 },
+        { "name": "Adobe Photoshop", "level": "Proficient", "score": 76 },
+        { "name": "Adobe Illustrator", "level": "Working knowledge", "score": 62 }
+      ]
+    }
+  ],
+  "qualifications": [
+    {
+      "id": "bsc-data-science",
+      "order": 1,
+      "year": "2022 — 2026",
+      "title": "BSc in Data Science",
+      "institution": "Eastern Africa Statistical Training Centre (EASTC) · Dar es Salaam",
+      "status": "Completed",
+      "description": "Graduated after building a rigorous foundation in statistical reasoning, machine learning and data engineering, with a focus on applying theory to real datasets.",
+      "focus": "Statistical Inference · Machine Learning · Database Systems · Research Methods · Big Data Analytics · Data Mining · Web Scraping"
+    },
+    {
+      "id": "acsee-rungwe",
+      "order": 2,
+      "year": "July 2021 — May 2023",
+      "title": "Advanced Certificate of Secondary Education (ACSEE)",
+      "institution": "Rungwe High School",
+      "status": "Completed",
+      "description": "Advanced secondary education with a science focus, completed before university studies.",
+      "focus": "Biology · Chemistry · Geography"
+    },
+    {
+      "id": "csee-kisarawe",
+      "order": 3,
+      "year": "January 2018 — October 2020",
+      "title": "Certificate of Secondary Education (CSEE)",
+      "institution": "Kisarawe Lutheran Junior Seminary",
+      "status": "Completed",
+      "description": "Ordinary level secondary education in science subjects.",
+      "focus": "Science Subjects"
+    },
+    {
+      "id": "web-cloud-computing",
+      "order": 4,
+      "year": "2025",
+      "title": "Web & Cloud Computing",
+      "institution": "Self-directed learning · Coursera, AWS, Render & Vercel",
+      "status": "Completed",
+      "description": "Deployed frontend and backend systems end to end, exploring serverless architecture, containerisation and modern CI/CD workflows.",
+      "focus": "Cloud deployment · Serverless architecture · CI/CD pipelines · Containerisation · AWS · Vercel · Render"
+    },
+    {
+      "id": "full-stack-development",
+      "order": 5,
+      "year": "2024",
+      "title": "Full-Stack Web Development",
+      "institution": "Self-directed · HTML, CSS, JavaScript, Node.js & MySQL",
+      "status": "Completed",
+      "description": "Built and deployed multi-page websites and REST API backends from scratch, with a strong emphasis on responsive design and database-backed applications.",
+      "focus": "Responsive design · REST APIs · MVC architecture · Authentication · MySQL · Node.js"
+    },
+    {
+      "id": "computer-applications",
+      "order": 6,
+      "year": "2023",
+      "title": "Certificate in Computer Applications",
+      "institution": "Secondary / Pre-university",
+      "status": "Completed",
+      "description": "Developed practical fluency with productivity software, spreadsheet modelling, internet literacy and everyday hardware troubleshooting.",
+      "focus": "Microsoft Office Suite · Spreadsheet modelling · Internet literacy · Hardware troubleshooting"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp_fgh_agritech",
+      "order": 1,
+      "role": "Web Developer Volunteer",
+      "organization": "FGH Agritech",
+      "location": "",
+      "period": "June 2026 — Present",
+      "url": "https://www.fghagritech.site",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "exp_nbc_field_attachment",
+      "order": 2,
+      "role": "Field Attachment — Data Analysis and Technical Support",
+      "organization": "NBC Head Office · Dept. of IT",
+      "location": "Dar es Salaam, Tanzania",
+      "period": "July 10 — August 22",
+      "url": "",
+      "description": "",
+      "bullets": [
+        "Carried out data analysis.",
+        "Helped in different hardware and software solutions.",
+        "Provided technical support for different day-to-day problems."
+      ]
+    },
+    {
+      "id": "exp_jkt_national_service",
+      "order": 3,
+      "role": "National Service Training",
+      "organization": "JKT National Service — 834KJ Makutupora Military Camp",
+      "location": "",
+      "period": "June 2023 — September 2023",
+      "url": "",
+      "description": "",
+      "bullets": [
+        "Completed military training under the supervision of senior officers.",
+        "Built strong physical fitness, discipline and teamwork.",
+        "Assisted with administrative and team activities."
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert_jkt",
+      "order": 1,
+      "name": "JKT National Service Training Certificate",
+      "issuer": "",
+      "year": ""
+    },
+    {
+      "id": "cert_acsee",
+      "order": 2,
+      "name": "Advanced Level Secondary Education Certificate",
+      "issuer": "",
+      "year": ""
+    },
+    {
+      "id": "cert_csee",
+      "order": 3,
+      "name": "Ordinary Level Secondary Education Certificate",
+      "issuer": "",
+      "year": ""
+    }
+  ],
+  "languages": [
+    { "id": "lang_swahili", "order": 1, "name": "Swahili", "level": "Excellent (Speaking, Reading, Writing)" },
+    { "id": "lang_english", "order": 2, "name": "English", "level": "Excellent (Speaking, Reading, Writing)" }
+  ],
+  "referees": [
+    {
+      "id": "ref_nesia_mkini",
+      "order": 1,
+      "name": "Ms. Nesia Mkini",
+      "title": "Supervisor, Bank Operations",
+      "organization": "Azania Bank",
+      "email": "semkni@gmail.com",
+      "phone": "+255 685 001 770"
+    },
+    {
+      "id": "ref_fidelis_mugasha",
+      "order": 2,
+      "name": "Mr. Fidelis A. Mugasha",
+      "title": "Founder and Chairman of Board of Directors",
+      "organization": "FGH Agritech",
+      "email": "mugashafidelis@gmail.com",
+      "phone": "+255 784 662 421"
+    }
+  ],
+  "projects": [
+    {
+      "id": "prj_cloud_portfolio",
+      "title": "Cloud Portfolio Platform",
+      "description": "A responsive personal portfolio delivered as a Vercel-hosted frontend and a Render-hosted Node.js API, with an admin workspace for publishing projects, updating contact details and reading incoming messages.",
+      "tags": ["HTML", "CSS", "JavaScript", "Node.js", "Vercel", "Render"],
+      "category": "Full-Stack",
+      "year": "2026",
+      "emoji": "🌐",
+      "accent": "#FF5C35",
+      "liveUrl": "",
+      "codeUrl": "https://github.com/GWANTAA",
+      "featured": true,
+      "order": 1,
+      "createdAt": "2026-12-29T12:00:00.000Z",
+      "updatedAt": "2026-12-29T12:00:00.000Z"
+    },
+    {
+      "id": "prj_portfolio_api",
+      "title": "Portfolio REST API",
+      "description": "An Express API that serves profile, skills, qualifications and project data to the portfolio frontend — with token-protected content routes, contact capture and JSON persistence.",
+      "tags": ["Express", "REST API", "Auth", "JSON Store", "CORS"],
+      "category": "Backend",
+      "year": "2026",
+      "emoji": "⚙️",
+      "accent": "#123F33",
+      "liveUrl": "",
+      "codeUrl": "https://github.com/GWANTAA",
+      "featured": false,
+      "order": 2,
+      "createdAt": "2026-12-29T12:00:00.000Z",
+      "updatedAt": "2026-12-29T12:00:00.000Z"
+    }
+  ],
+  "messages": []
+}
